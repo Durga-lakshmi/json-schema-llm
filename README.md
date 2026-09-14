@@ -30,17 +30,17 @@ Dataset Size:
 - Test: 50
 
 ## How to Run
-###Training & Inference
+### Training & Inference
 - Go to https://colab.research.google.com
 - Select File → Open notebook → GitHub and paste the repository URL, or upload the .ipynb file directly.
 - Runtime → Change runtime type → Hardware accelerator → T4 GPU
 - Run all the cells
 
-###Evaluation
+### Evaluation
 - cd evaluation
 - python eval.py
 
-###Deployment
+### Deployment
 1. Model deployment 
   - cd deployment
   - model_deployment.py -> Replace the folder_path and repo_id with your paths
